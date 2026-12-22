@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Quantum-Biological-Magnetometry-for-GPS-Denied-Navigation"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Quantum-Biological-Magnetometry-for-GPS-Denied-Navigation)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Quantum-Biological-Magnetometry-for-GPS-Denied-Navigation"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"

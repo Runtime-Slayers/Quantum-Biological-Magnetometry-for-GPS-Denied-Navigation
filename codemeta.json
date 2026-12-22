@@ -1,0 +1,52 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "BREAKTHROUGH 04: Quantum-Biological Navigation (Birds → Drones)",
+  "description": "Quantum-Biological Magnetometry for GPS-Denied Drone Navigation: Nitrogen-Vacancy Diamond Sensors with Radical-Pair-Inspired Signal Processing",
+  "codeRepository": "https://github.com/Runtime-Slayers/Quantum-Biological-Magnetometry-for-GPS-Denied-Navigation",
+  "issueTracker": "https://github.com/Runtime-Slayers/Quantum-Biological-Magnetometry-for-GPS-Denied-Navigation/issues",
+  "version": "1.0.0",
+  "dateModified": "2026-12-22",
+  "dateCreated": "2026-12-22",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-4010-050X",
+      "givenName": "Saran",
+      "familyName": "Boddu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Anti"
+    },
+    {
+      "@type": "Person",
+      "name": "Antigravity"
+    },
+    {
+      "@type": "Person",
+      "name": "SLR2 Health"
+    },
+    {
+      "@type": "Person",
+      "name": "Runtime Slayers Research"
+    },
+    {
+      "@type": "Person",
+      "name": "Bhavanam Rajendra Reddy"
+    },
+    {
+      "@type": "Person",
+      "name": "B. Rajendra Reddy"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "programmingLanguage": "Python",
+  "keywords": [
+    "quantum-biological-magnetometry-for-gps-denied-navigation"
+  ]
+}
